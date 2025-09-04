@@ -1,0 +1,22 @@
+{
+  "name": "wishinfinite-playwright-bdd-automation-framework",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "cucumberWithTS": "cucumber-js src/features/*.feature --require-module ts-node/register --require src/step-definitions/**/**/*.ts --require src/utils/cucumber-timeout.ts --require src/pages/*.ts --require src/utils/commonUtils.ts",
+    "wishinfinite": "npx cucumber-js && ts-node ./src/index.ts"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "@cucumber/cucumber": "^12.1.0",
+    "@playwright/test": "^1.54.1",
+    "@types/node": "^24.1.0",
+    "ts-node": "^10.9.2"
+  },
+  "dependencies": {
+    "allure-playwright": "^2.15.1"
+  }
+}

@@ -1,0 +1,947 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "wishinfinite.com---forms-page;validate---successful-login",
+        "keyword": "Scenario Outline",
+        "line": 14,
+        "name": "Validate - Successful Login",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 7300359199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "User navigate to the wishinfinite page",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5406806099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 6,
+            "name": "User click on E-Commerce App",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1290347799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "User enter a username 'WishInfinite'",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 36946299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "User enter a password 'WishInfinite@01'",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:29"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 36955999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "User click on login button",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:34"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 113318299
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "User should be presented with message 'E-Commerce App'",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:39"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 87095999
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 846009099
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 1
+          },
+          {
+            "name": "@eCommerceApp",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "wishinfinite.com---forms-page;place-orders",
+        "keyword": "Scenario Outline",
+        "line": 31,
+        "name": "Place Orders",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2196453099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 18,
+            "name": "User navigate to the wishinfinite page",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1678737399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 19,
+            "name": "User click on E-Commerce App",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 590291099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 20,
+            "name": "User enter a username 'WishInfinite'",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 26642399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 21,
+            "name": "User enter a password 'WishInfinite@01'",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:29"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 29633099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 22,
+            "name": "User click on login button",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:34"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 90116900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 23,
+            "name": "User should be presented with message 'E-Commerce App'",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:39"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 154275799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 24,
+            "name": "User place order for product1 an product2",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:44"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 269432000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 25,
+            "name": "User click on View Orders",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:50"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 115546900
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 26,
+            "name": "Verify Order status is complete for both the product",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:55"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 16251700
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 775173999
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 1
+          },
+          {
+            "name": "@eCommerceApp",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "wishinfinite.com---forms-page;add-a-new-product",
+        "keyword": "Scenario Outline",
+        "line": 53,
+        "name": "Add a new Product",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1936317699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 35,
+            "name": "User navigate to the wishinfinite page",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5199903500
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 36,
+            "name": "User click on E-Commerce App",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 959969199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 37,
+            "name": "User enter a username 'WishInfinite'",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 21770100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 38,
+            "name": "User enter a password 'WishInfinite@01'",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:29"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 27862600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 39,
+            "name": "User click on login button",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:34"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 87104199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 40,
+            "name": "User should be presented with message 'E-Commerce App'",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:39"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 77763600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 41,
+            "name": "User navigate to the Product Management section",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:61"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 157587499
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 42,
+            "name": "User click on Add Product button",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:66"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 410037700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 43,
+            "name": "User enter Title \"Test Product 4\"",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:71"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 44788999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 44,
+            "name": "User enter Desciption \"This is a Laptop\"",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:76"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 45361799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 45,
+            "name": "User enter Price 70",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:81"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 44370100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 46,
+            "name": "User enter Stock 8",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:86"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 39999600
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 47,
+            "name": "User enter Category \"Electronics\"",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:91"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 36000100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 48,
+            "name": "User click on Create button",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:96"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 212752399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 49,
+            "name": "Verify the product should added in Product Management section",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:101"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 19185899
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 654990599
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 1
+          },
+          {
+            "name": "@eCommerceApp",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "wishinfinite.com---forms-page;edit-and-delete-the-product",
+        "keyword": "Scenario Outline",
+        "line": 71,
+        "name": "Edit and Delete the Product",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 2442941599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 57,
+            "name": "User navigate to the wishinfinite page",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 4389770199
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 58,
+            "name": "User click on E-Commerce App",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1753432699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 59,
+            "name": "User enter a username 'WishInfinite'",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:24"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 29334399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 60,
+            "name": "User enter a password 'WishInfinite@01'",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:29"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 35797800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 61,
+            "name": "User click on login button",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:34"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 85081599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 62,
+            "name": "User should be presented with message 'E-Commerce App'",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:39"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 95067099
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 63,
+            "name": "User navigate to the Product Management section",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:61"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 172719799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 64,
+            "name": "User click on Edit button",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:106"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 474933399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 65,
+            "name": "User Update the Product stock to 5",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:111"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 24076399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 66,
+            "name": "User click on Update button",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:116"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 330370300
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 67,
+            "name": "User click on the delete button and click on OK",
+            "match": {
+              "location": "src\\step-definitions\\E-CommerceApp_Steps.ts:121"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 5194788999
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 724367899
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 1
+          },
+          {
+            "name": "@eCommerceApp",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "wishinfinite.com---forms-page",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "wishinfinite.com - Forms Page",
+    "tags": [
+      {
+        "name": "@regression",
+        "line": 1
+      },
+      {
+        "name": "@eCommerceApp",
+        "line": 1
+      }
+    ],
+    "uri": "src\\features\\E-CommerceApp.feature"
+  },
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "wishinfinite.com---forms-page;valid-forms-submission",
+        "keyword": "Scenario",
+        "line": 4,
+        "name": "Valid Forms submission",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1371850700
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 5,
+            "name": "User navigate to the wishinfinite form page",
+            "match": {
+              "location": "src\\step-definitions\\Forms_Steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2479026400
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 6,
+            "name": "User type text input \"Playwright\"",
+            "match": {
+              "location": "src\\step-definitions\\Forms_Steps.ts:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 909498999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 7,
+            "name": "User type text area \"Playwright with typescript Automation.\"",
+            "match": {
+              "location": "src\\step-definitions\\Forms_Steps.ts:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 19487000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 8,
+            "name": "User enter password \"Password@123\"",
+            "match": {
+              "location": "src\\step-definitions\\Forms_Steps.ts:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 22590100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "User type email \"medimpacttest@gmail.com\"",
+            "match": {
+              "location": "src\\step-definitions\\Forms_Steps.ts:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 19716000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 10,
+            "name": "User click on submit form button",
+            "match": {
+              "location": "src\\step-definitions\\Forms_Steps.ts:35"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1133654599
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 467972900
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 1
+          },
+          {
+            "name": "@form",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "wishinfinite.com---forms-page;reset-forms-submission",
+        "keyword": "Scenario",
+        "line": 12,
+        "name": "Reset Forms submission",
+        "steps": [
+          {
+            "keyword": "Before",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 1278991200
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 13,
+            "name": "User navigate to the wishinfinite form page",
+            "match": {
+              "location": "src\\step-definitions\\Forms_Steps.ts:12"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 2919514100
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 14,
+            "name": "User type text input \"Playwright\"",
+            "match": {
+              "location": "src\\step-definitions\\Forms_Steps.ts:19"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 294715000
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 15,
+            "name": "User type text area \"Playwright with typescript Automation.\"",
+            "match": {
+              "location": "src\\step-definitions\\Forms_Steps.ts:23"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 30611399
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 16,
+            "name": "User enter password \"Password@123\"",
+            "match": {
+              "location": "src\\step-definitions\\Forms_Steps.ts:27"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 31115699
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "User type email \"medimpacttest@gmail.com\"",
+            "match": {
+              "location": "src\\step-definitions\\Forms_Steps.ts:31"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 24591799
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 18,
+            "name": "User click on Reset form button",
+            "match": {
+              "location": "src\\step-definitions\\Forms_Steps.ts:39"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1065349900
+            }
+          },
+          {
+            "keyword": "After",
+            "hidden": true,
+            "result": {
+              "status": "passed",
+              "duration": 897140999
+            }
+          }
+        ],
+        "tags": [
+          {
+            "name": "@regression",
+            "line": 1
+          },
+          {
+            "name": "@form",
+            "line": 1
+          }
+        ],
+        "type": "scenario"
+      }
+    ],
+    "id": "wishinfinite.com---forms-page",
+    "line": 2,
+    "keyword": "Feature",
+    "name": "wishinfinite.com - Forms Page",
+    "tags": [
+      {
+        "name": "@regression",
+        "line": 1
+      },
+      {
+        "name": "@form",
+        "line": 1
+      }
+    ],
+    "uri": "src\\features\\Forms.feature"
+  }
+]
